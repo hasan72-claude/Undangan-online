@@ -34,7 +34,7 @@
   --ivory:#faf7ef;
   --cream:#f3efe2;
   --gold:#b8985a;
-  --ink:#3b4636;
+  --ink:#faf7ef;
 
   /* ★ GANTI (GAMBAR LATAR DARI CANVA) ★
      Simpan file dari Canva di folder yang sama dengan index.html,
@@ -96,7 +96,7 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
   display:inline-block;cursor:pointer;text-decoration:none;
   font:400 .78rem 'Montserrat',sans-serif;letter-spacing:.2em;text-transform:uppercase;
   padding:14px 28px;border-radius:999px;
-  border:1px solid var(--gold);color:var(--sage-deep);background:transparent;
+  border:1px solid var(--gold);color:var(--ivory);background:transparent;
   transition:.25s;
 }
 .btn:hover,.btn:active{background:var(--gold);color:#fff}
@@ -138,25 +138,25 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
    ========================================================= */
 .sec{padding:68px 28px;text-align:center;position:relative}
 .sec + .sec{border-top:1px solid rgba(184,152,90,.25)}
-.sec h2.title{font-size:2.1rem;color:var(--sage-deep);margin:8px 0 4px}
+.sec h2.title{font-size:2.1rem;color:var(--ivory);margin:8px 0 4px}
 .sec p{font-size:.88rem}
-.muted{color:#6b7763}
+.muted{color:##e5e8df}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
 
 /* Hero */
 .hero{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.hero .names{font-size:3.3rem;line-height:1.05;color:var(--sage-deep);margin:12px 0}
+.hero .names{font-size:3.3rem;line-height:1.05;color:var(--ivory);margin:12px 0}
 .hero .names span{display:block;font-style:italic;color:var(--gold);font-size:1.7rem}
-.hero .fullnames{color:var(--sage-deep)}
+.hero .fullnames{color:var(--ivory)}
 .hero .date{letter-spacing:.25em;font-size:.82rem;margin-top:6px}
 .scroll-hint{margin-top:40px;font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
 .scroll-hint::after{content:"";display:block;width:1px;height:38px;background:var(--gold);margin:10px auto 0;animation:drop 1.8s infinite}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
 /* Salam & ayat */
-.salam{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--sage-deep);margin-bottom:14px}
+.salam{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ivory);margin-bottom:14px}
 .ayat{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.12rem;line-height:1.75;margin-top:6px}
 .ayat-ref{font-size:.72rem;letter-spacing:.2em;margin-top:12px;color:var(--gold)}
 
@@ -180,20 +180,21 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
 /* Kartu acara */
 .card{
   background:rgba(250,247,239,.85);border:1px solid var(--gold);
-  padding:30px 22px;margin-top:26px;position:relative;
+  padding:30px 22px;margin-top:26px;position:relative;color:#3b4636;
 }
 .card::after{content:"";position:absolute;inset:5px;border:1px solid rgba(184,152,90,.35);pointer-events:none}
 .card h3{font-size:1.5rem;color:var(--sage-deep);margin-bottom:10px}
 .card .big{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--sage-deep);line-height:1.35}
 .card .row{margin:14px 0}
 .card .btn{margin-top:18px}
-
+card .btn:not(.solid){color:var(--sage-deep)}
+     
 /* Countdown */
 .cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
 .cd-item{border:1px solid var(--gold);padding:16px 4px;background:rgba(250,247,239,.7)}
 .cd-item b{display:block;font:500 2.1rem/1 'Cormorant Garamond',serif;color:var(--sage-deep)}
 .cd-item small{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-#cdDone{display:none;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--sage-deep);margin-top:24px}
+#cdDone{display:none;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--ivory);margin-top:24px}
 
 /* Amplop digital */
 .bank{margin-top:22px}
@@ -202,15 +203,15 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
 .bank .an{font-size:.8rem}
 
 /* RSVP */
-.field{width:100%;margin-top:22px;padding:13px 16px;font:300 .9rem 'Montserrat',sans-serif;color:var(--ink);
+.field{width:100%;margin-top:22px;padding:13px 16px;font:300 .9rem 'Montserrat',sans-serif;color:#3b4636;
   background:rgba(250,247,239,.9);border:1px solid var(--gold);border-radius:0;outline:none;text-align:center}
 .field:focus{box-shadow:0 0 0 3px rgba(184,152,90,.2)}
 .rsvp-btns{display:flex;flex-direction:column;gap:12px;margin-top:20px;align-items:center}
 
 /* Penutup */
-.closing .names{font-size:2.6rem;color:var(--sage-deep);margin-top:10px}
+.closing .names{font-size:2.6rem;color:var(--ivory);margin-top:10px}
 .closing .names span{font-style:italic;color:var(--gold)}
-footer{padding:26px 20px 90px;text-align:center;font-size:.68rem;letter-spacing:.15em;color:#7d8a74}
+footer{padding:26px 20px 90px;text-align:center;font-size:.68rem;letter-spacing:.15em;color:#e5e8df}
 
 /* Tombol musik */
 .music{

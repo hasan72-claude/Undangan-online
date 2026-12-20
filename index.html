@@ -182,25 +182,25 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
   background:rgba(250,247,239,.85);border:1px solid var(--gold);
   padding:30px 22px;margin-top:26px;position:relative;color:#3b4636;
 }
-.card::after{content:"";position:absolute;inset:5px;border:1px solid rgba(184,152,90,.35);pointer-events:none}
+.card::after{content:"";position:absolute;inset:5px;border:1px solid rgba(184,152,90,.95);pointer-events:none}
 .card h3{font-size:1.5rem;color:var(--sage-deep);margin-bottom:10px}
 .card .big{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--sage-deep);line-height:1.35}
 .card .row{margin:14px 0}
 .card .btn{margin-top:18px}
-card .btn:not(.solid){color:var(--sage-deep)}
+.card .btn:not(.solid){color:#1f281b;border-color:#7a5a1e;font-weight:500}
      
 /* Countdown */
 .cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
-.cd-item{border:1px solid var(--gold);padding:16px 4px;background:rgba(250,247,239,.7)}
-.cd-item b{display:block;font:500 2.1rem/1 'Cormorant Garamond',serif;color:var(--sage-deep)}
-.cd-item small{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.cd-item{border:1px solid var(--gold);padding:16px 4px;background:rgba(250,247,239,.95)}
+.cd-item b{display:block;font:600 2.1rem/1 'Cormorant Garamond',serif;color:#1f281b}
+.cd-item small{font-size:.60rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#7a5a1e}
 #cdDone{display:none;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--ivory);margin-top:24px}
 
 /* Amplop digital */
 .bank{margin-top:22px}
-.bank .nm{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.bank .no{font:500 1.7rem 'Cormorant Garamond',serif;letter-spacing:.12em;color:var(--sage-deep);margin:6px 0 2px;word-break:break-all}
-.bank .an{font-size:.8rem}
+.bank .nm{font-size:.7rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#7a5a1e}
+.bank .no{font:600 1.7rem 'Cormorant Garamond',serif;letter-spacing:.12em;color:#1f281b;margin:6px 0 2px;word-break:break-all}
+.bank .an{font-size:.8rem;color:#2c3a25;font-weight:500;}
 
 /* RSVP */
 .field{width:100%;margin-top:22px;padding:13px 16px;font:300 .9rem 'Montserrat',sans-serif;color:#3b4636;
